@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Notes — Keep it clear</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="notes-app.css"/>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">
+      <svg viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h12v2H3z"/></svg>
+    </div>
+    Noted
+  </div>
+  <span id="note-count-badge">0 notes</span>
+</header>
+
+<main>
+  <!-- Composer -->
+  <div class="composer">
+    <div class="composer-title">New Note</div>
+    <input id="note-title" type="text" placeholder="Title your thought…" maxlength="80" autocomplete="off"/>
+    <textarea id="note-body" placeholder="Write something worth keeping…" maxlength="1000"></textarea>
+    <div class="composer-footer">
+      <span class="char-counter"><span id="char-count">0</span> / 1000</span>
+      <button id="add-btn" disabled>
+        <svg viewBox="0 0 24 24"><path d="M12 4v16m-8-8h16"/></svg>
+        Add Note
+      </button>
+    </div>
+  </div>
+
+  <!-- Toolbar -->
+  <div class="toolbar">
+    <span class="section-label">Your Notes</span>
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24"><path d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      <input id="search-input" type="text" placeholder="Search notes…" autocomplete="off"/>
+    </div>
+  </div>
+
+  <!-- Grid -->
+  <div id="notes-grid">
+    <div id="empty-state">
+      <div class="empty-icon">
+        <svg viewBox="0 0 24 24"><path d="M9 12h6m-6 4h6m2 4H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5l5 5v11a2 2 0 0 1-2 2z"/></svg>
+      </div>
+      <h3>Nothing here yet</h3>
+      <p>Start writing your first note above and it will appear here.</p>
+    </div>
+  </div>
+</main>
+
+<div id="toast"></div>
+
+<script src="notes-app.js"></script>
+</body>
+</html>
